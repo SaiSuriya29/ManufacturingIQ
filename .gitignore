@@ -1,0 +1,43 @@
+
+# Environment variables and virtual environments
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ChromaDB vector database
+vector_db/
+chroma_db/
+
+# Evaluation files and results
+evaluation/
+evaluation_results/
+evaluation_improved/
+
+# PDF documents - keep locally, do not upload
+data/raw/**
+!data/raw/**/
+!data/raw/**/.gitkeep
+
+# Jupyter notebooks
+*.ipynb
+
+# macOS files
+.DS_Store
+.DS_Store?
+
+# Editor settings
+.vscode/
+
+# Local development tools
+.freebuff/
+
+# Temporary and log files
+*.log
+*.tmp

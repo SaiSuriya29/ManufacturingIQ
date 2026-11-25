@@ -1,0 +1,61 @@
+
+# ==============================
+# ManufacturingIQ Dependencies
+# ==============================
+
+# LangChain and RAG
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-chroma
+langchain-groq
+langchain-huggingface
+langchain-nvidia-ai-endpoints
+langchain-ollama
+langchain-openai
+
+# Keyword retrieval
+rank-bm25
+
+# Agent orchestration
+langgraph
+
+# Vector database
+chromadb
+
+# Embeddings
+torch
+transformers
+accelerate
+sentence-transformers
+FlagEmbedding
+
+# PDF processing
+pymupdf
+camelot-py
+tqdm
+pypdf
+pdfplumber
+
+# Web research
+tavily-python
+ddgs
+requests
+beautifulsoup4
+
+# Application interface
+streamlit
+fastapi
+uvicorn
+
+# Report generation
+python-docx
+
+# Data processing
+numpy
+pandas
+
+# Configuration and validation
+python-dotenv
+pydantic
