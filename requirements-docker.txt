@@ -1,0 +1,32 @@
+
+# API and frontend
+fastapi
+uvicorn
+pydantic
+streamlit
+requests
+
+# LangChain and agent workflow
+langchain-core
+langchain-text-splitters
+langchain-chroma
+langchain-huggingface
+langchain-groq
+langgraph
+
+# Retrieval and vector database
+rank-bm25
+chromadb
+
+# Embeddings and reranking
+torch
+sentence-transformers
+
+# PDF processing
+pymupdf
+camelot-py
+tqdm
+pandas
+
+# Environment configuration
+python-dotenv

@@ -11,6 +11,10 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+# Model cache
+.cache/
+.cache/huggingface/
+
 # ChromaDB vector database
 vector_db/
 chroma_db/

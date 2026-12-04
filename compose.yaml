@@ -1,0 +1,35 @@
+services:
+
+  backend:
+    build: .
+    container_name: manufacturingiq-backend
+    command: ["python", "main.py"]
+    env_file:
+      - .env
+    ports:
+      - "8004:8004"
+    volumes:
+      - ./vector_db:/app/vector_db
+      - huggingface_cache:/app/.cache/huggingface
+    
+  
+  frontend:
+    build: .
+    container_name: manufacturingiq-frontend
+    command:
+    - streamlit
+    - run
+    - src/streamlit_app.py
+    - --server.port
+    - "8501"
+    - --server.address
+    - 0.0.0.0
+    - --server.headless
+    - "true"
+
+    ports:
+      - "8501:8501"
+    depends_on:
+      - backend
+volumes:
+ huggingface_cache:
