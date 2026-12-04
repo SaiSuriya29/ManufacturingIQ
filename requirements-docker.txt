@@ -19,7 +19,7 @@ rank-bm25
 chromadb
 
 # Embeddings and reranking
-torch
+
 sentence-transformers
 
 # PDF processing

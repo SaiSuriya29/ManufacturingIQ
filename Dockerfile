@@ -17,6 +17,7 @@ COPY requirements-docker.txt .
 
 # 6. Install Python dependencies
 RUN pip install --no-cache-dir --upgrade pip \
+    && pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu \
     && pip install --no-cache-dir -r requirements-docker.txt
 
 # 7. Copy project files
